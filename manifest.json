@@ -1,0 +1,27 @@
+{
+  "manifest_version": "0.3",
+  "name": "cnyes-cli-pp-mcp",
+  "display_name": "Cnyes News",
+  "version": "4.5.1",
+  "description": "Cnyes News API surface as MCP tools.",
+  "author": {
+    "name": "CLI Printing Press"
+  },
+  "license": "Apache-2.0",
+  "server": {
+    "type": "binary",
+    "entry_point": "bin/cnyes-cli-pp-mcp",
+    "mcp_config": {
+      "command": "${__dirname}/bin/cnyes-cli-pp-mcp",
+      "args": []
+    }
+  },
+  "compatibility": {
+    "claude_desktop": ">=1.0.0",
+    "platforms": [
+      "darwin",
+      "linux",
+      "win32"
+    ]
+  }
+}

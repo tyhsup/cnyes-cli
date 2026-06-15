@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-18T15:07:22.4541032Z",
+  "printing_press_version": "4.5.1",
+  "api_name": "cnyes-cli",
+  "display_name": "Cnyes News",
+  "cli_name": "cnyes-cli-pp-cli",
+  "owner": "ting-yu-hsu",
+  "printer": "ting-yu-hsu",
+  "printer_name": "Ting-Yu Hsu",
+  "spec_path": "e:\\Infinity\\mydjango\\cnyes-openapi.yaml",
+  "spec_format": "openapi3",
+  "spec_checksum": "sha256:10582bb3dc9b597ee12f580a8f7397132712f1b6e6a3e87bb1ccddaec44aa114",
+  "mcp_binary": "cnyes-cli-pp-mcp",
+  "mcp_tool_count": 2,
+  "mcp_public_tool_count": 2,
+  "mcp_ready": "full",
+  "api_version": "1.0.0",
+  "auth_type": "none"
+}
